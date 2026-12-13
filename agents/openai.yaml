@@ -1,0 +1,4 @@
+interface:
+  display_name: "立体绘本动画工作室"
+  short_description: "制作宽幅翻页动画，编排逐帧角色、三维运镜与纸景遮挡并检查成片"
+  default_prompt: "请用 $pop-up-storybook-studio 设计并制作一段有趣的立体绘本动画，先用真实素材测试动作与翻页。"
